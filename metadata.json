@@ -1,0 +1,6 @@
+{
+  "name": "TicketSense Level 1 — Support Ticket Foundations",
+  "description": "Interactive Level 1 Foundations workbench for Project 11: Customer Support Ticket Intelligence. Clean ticket text, explore distributions, run statistical hypothesis tests, engineer TF-IDF and time features, audit data leakage, and export runnable Jupyter notebooks and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
